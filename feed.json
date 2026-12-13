@@ -1,0 +1,70 @@
+{
+  "v": 1,
+  "signer": "b1163a9872cc94c37a6e1af2c0f08d821e93c8310e11c367dfaa2fc832b93c05",
+  "apps": [
+    {
+      "package": "app.languageline",
+      "name": "Language Line",
+      "mono": "L",
+      "subtitle": "The *line apps in one place",
+      "subtitle_mn": "*line аппууд нэг дор",
+      "order": 0
+    },
+    {
+      "package": "app.wordline",
+      "name": "Wordline",
+      "mono": "Aa",
+      "subtitle": "Vocabulary",
+      "subtitle_mn": "Үгийн сан",
+      "order": 1
+    },
+    {
+      "package": "app.grammarline",
+      "name": "Grammarline",
+      "mono": "Gr",
+      "subtitle": "Grammar",
+      "subtitle_mn": "Дүрэм",
+      "order": 2
+    },
+    {
+      "package": "app.listenline",
+      "name": "Listenline",
+      "mono": "Ll",
+      "subtitle": "Listening",
+      "subtitle_mn": "Сонсож ойлгох",
+      "order": 3
+    },
+    {
+      "package": "app.readline",
+      "name": "Readline",
+      "mono": "Rd",
+      "subtitle": "Reading",
+      "subtitle_mn": "Уншиж ойлгох",
+      "order": 4
+    },
+    {
+      "package": "app.speakline",
+      "name": "Speakline",
+      "mono": "Sp",
+      "subtitle": "Speaking",
+      "subtitle_mn": "Ярьж харилцах",
+      "order": 5
+    },
+    {
+      "package": "app.writeline",
+      "name": "Writeline",
+      "mono": "Wr",
+      "subtitle": "Writing",
+      "subtitle_mn": "Бичиж илэрхийлэх",
+      "order": 6
+    },
+    {
+      "package": "app.soundline",
+      "name": "Soundline",
+      "mono": "Sd",
+      "subtitle": "Pronunciation",
+      "subtitle_mn": "Дуудлага",
+      "order": 7
+    }
+  ]
+}
