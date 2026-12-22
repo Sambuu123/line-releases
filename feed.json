@@ -11,6 +11,17 @@
       "order": 0,
       "releases": [
         {
+          "version": "0.4.3",
+          "code": 9,
+          "channel": "stable",
+          "date": "2026-12-23",
+          "notes": "- A new home: Apps and My progress, installed and available apps in lists, one button to update\n- A ⋮ menu on each app: what's new, other versions, pin, uninstall\n- Only the family's colours, and new icons written with a pen",
+          "notes_mn": "- Шинэ нүүр: Аппууд ба Миний явц, суусан болон суулгах боломжтой аппууд жагсаалтаар, нэг товчоор шинэчилнэ\n- Апп бүрт ⋮ цэс: юу шинэ вэ, бусад хувилбар, дээр бэхлэх, устгах\n- Зөвхөн өөрийн өнгөнүүд, үзгээр бичсэн шинэ icon-ууд",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/languageline-v0.4.3/LanguageLine-0.4.3.apk",
+          "sha256": "ddeeb63b9619846ff0571b836cf6f5b5790c3852980e31c11436d7c158eb3b4a",
+          "size": 1434925
+        },
+        {
           "version": "0.2.2",
           "code": 4,
           "channel": "stable",
