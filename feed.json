@@ -29,7 +29,20 @@
       "mono": "Aa",
       "subtitle": "Vocabulary",
       "subtitle_mn": "Үгийн сан",
-      "order": 1
+      "order": 1,
+      "releases": [
+        {
+          "version": "1.7.0",
+          "code": 16,
+          "channel": "stable",
+          "date": "2026-12-22",
+          "notes": "Works with Language Line: it finds Wordline and shows your progress in every language. Many fixes.",
+          "notes_mn": "Language Line-тай холбогдлоо: Wordline-ийг олж, хэл бүрийн явцыг харуулна. Олон алдаа засагдсан.",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/wordline-v1.7.0/Wordline-1.7.0.apk",
+          "sha256": "fa30ee712a78784d31431b722cd572bdbba2b7d6482e1a82a52bbf588b3a2833",
+          "size": 3581691
+        }
+      ]
     },
     {
       "package": "app.grammarline",
