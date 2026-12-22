@@ -11,6 +11,17 @@
       "order": 0,
       "releases": [
         {
+          "version": "0.2.1",
+          "code": 3,
+          "channel": "stable",
+          "date": "2026-12-22",
+          "notes": "Faster and smoother: the apps' progress is read in the background, so Language Line no longer stops for a moment while it asks them.",
+          "notes_mn": "Илүү хурдан, саадгүй: аппуудын явцыг арын горимд уншдаг болсон тул Language Line түр гацахаа больсон.",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/languageline-v0.2.1/LanguageLine-0.2.1.apk",
+          "sha256": "ff8ee2965a02eeb04cb638699b1529d6ae0742e9c18b496265d405bc26dcb550",
+          "size": 1406253
+        },
+        {
           "version": "0.2.0",
           "code": 2,
           "channel": "stable",
