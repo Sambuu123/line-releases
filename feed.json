@@ -65,6 +65,17 @@
       "order": 1,
       "releases": [
         {
+          "version": "1.10.0",
+          "code": 25,
+          "channel": "stable",
+          "date": "2026-12-23",
+          "notes": "- 95 more everyday English words: 7126 in all, with travel, health and home words",
+          "notes_mn": "- Өдөр тутмын 95 англи үг нэмэгдсэн: нийт 7126. Аялал, эрүүл мэнд, гэр ахуйн үгс орсон",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/wordline-v1.10.0/Wordline-1.10.0.apk",
+          "sha256": "69b6f3e1bbb5ff02b279a7551f0371e67a0e83e06d16c29b8e33c02c46ed8dce",
+          "size": 3630843
+        },
+        {
           "version": "1.9.2",
           "code": 24,
           "channel": "stable",
