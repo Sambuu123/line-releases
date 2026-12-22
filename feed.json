@@ -54,6 +54,17 @@
       "order": 1,
       "releases": [
         {
+          "version": "1.9.2",
+          "code": 24,
+          "channel": "stable",
+          "date": "2026-12-23",
+          "notes": "- 272 more everyday English words: 7031 English and 7406 Japanese words in all\n- A new icon, written with a pen\n- The opening no longer shows an empty screen for a moment\n- Mongolian titles in the app's own font, and an orange text cursor",
+          "notes_mn": "- Өдөр тутмын 272 англи үг нэмэгдсэн: нийт 7031 англи, 7406 япон үг\n- Үзгээр бичсэн шинэ icon\n- Нээгдэхэд хоромхон зуур хоосон дэлгэц гардаг байсныг зассан\n- Монгол гарчиг аппын өөрийн фонтоор, бичих курсор улбар шар өнгөтэй болсон",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/wordline-v1.9.2/Wordline-1.9.2.apk",
+          "sha256": "3672f484f0a240f03d407baeccb758ff663d69f33030e8054a2a1097d7cb16ca",
+          "size": 3622651
+        },
+        {
           "version": "1.8.1",
           "code": 18,
           "channel": "stable",
