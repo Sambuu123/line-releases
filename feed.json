@@ -54,6 +54,17 @@
       "order": 1,
       "releases": [
         {
+          "version": "1.8.0",
+          "code": 17,
+          "channel": "stable",
+          "date": "2026-12-22",
+          "notes": "Letters are one table now: hiragana and katakana with their sounds, no tests to pass. A short guide in every section. Quieter letter buttons that press like the others. Fixes.",
+          "notes_mn": "Үсэг нэг хүснэгт боллоо: хирагана, катакана дуудлагатайгаа, шалгалт давах шаардлагагүй. Хэсэг бүрд богино заавар нэмэгдсэн. Үсгийн товчнууд зөөлөн өнгөтэй, бусад товч шиг дарагддаг боллоо. Алдаанууд засагдсан.",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/wordline-v1.8.0/Wordline-1.8.0.apk",
+          "sha256": "2303a523449040f9157419fb2a2028773a6788e442c615ccc1caf969c85962d3",
+          "size": 3585787
+        },
+        {
           "version": "1.7.0",
           "code": 16,
           "channel": "stable",
