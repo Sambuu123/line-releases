@@ -8,7 +8,20 @@
       "mono": "L",
       "subtitle": "The *line apps in one place",
       "subtitle_mn": "*line аппууд нэг дор",
-      "order": 0
+      "order": 0,
+      "releases": [
+        {
+          "version": "0.2.0",
+          "code": 2,
+          "channel": "stable",
+          "date": "2026-12-22",
+          "notes": "First release in the channel. Lists, installs and updates the *line apps; My progress brings every app together: today, days in a row, the last 30 days, each language.",
+          "notes_mn": "Сувагт гарсан анхны хувилбар. *line аппуудыг жагсааж, суулгаж, шинэчилнэ; Миний явц бүх аппыг нэгтгэнэ: өнөөдөр, дараалсан өдөр, сүүлийн 30 хоног, хэл тус бүр.",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/languageline-v0.2.0/LanguageLine-0.2.0.apk",
+          "sha256": "389168f93708585a463b58324e70d4b3914262ccc694136896a4e22a52a71d79",
+          "size": 1406253
+        }
+      ]
     },
     {
       "package": "app.wordline",
