@@ -11,6 +11,17 @@
       "order": 0,
       "releases": [
         {
+          "version": "0.2.2",
+          "code": 4,
+          "channel": "stable",
+          "date": "2026-12-22",
+          "notes": "Installing apps from Language Line works now: before, it stopped at \"Installing…\" and Android's question never appeared. If you have 0.2.0 or 0.2.1, download and install this version by hand once.",
+          "notes_mn": "Language Line-аас апп суулгадаг боллоо: өмнө нь «Суулгаж байна…» дээр гацаж, Android-ын асуулт гарч ирдэггүй байсан. 0.2.0, 0.2.1 хувилбартай бол энэ хувилбарыг нэг удаа гараар татаж суулгана уу.",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/languageline-v0.2.2/LanguageLine-0.2.2.apk",
+          "sha256": "76e94486dadd0d9da6e93e3ce46357b7636e31cedda58f6822dae1e610bec6bf",
+          "size": 1406253
+        },
+        {
           "version": "0.2.1",
           "code": 3,
           "channel": "stable",
