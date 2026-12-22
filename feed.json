@@ -50,7 +50,20 @@
       "mono": "Gr",
       "subtitle": "Grammar",
       "subtitle_mn": "Дүрэм",
-      "order": 2
+      "order": 2,
+      "releases": [
+        {
+          "version": "0.2.0",
+          "code": 2,
+          "channel": "stable",
+          "date": "2026-12-22",
+          "notes": "All the grammar: Japanese N5–N1 (269 points) and English A1–C2 (150 points), each with a lesson and exercises. Works with Language Line.",
+          "notes_mn": "Бүх дүрэм: япон хэл N5–N1 (269 дүрэм), англи хэл A1–C2 (150 дүрэм), тус бүр хичээл, дасгалтай. Language Line-тай холбогдлоо.",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/grammarline-v0.2.0/Grammarline-0.2.0.apk",
+          "sha256": "ba1597f8c81056ad22841acee34f82222bd065a4325e5e479516a3c0b2e465fa",
+          "size": 1766772
+        }
+      ]
     },
     {
       "package": "app.listenline",
