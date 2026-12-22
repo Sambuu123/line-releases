@@ -108,6 +108,17 @@
       "order": 2,
       "releases": [
         {
+          "version": "0.4.2",
+          "code": 7,
+          "channel": "stable",
+          "date": "2026-12-23",
+          "notes": "- A new home: today's sentence, and every grammar point on one line, level by level\n- 85 new grammar points: 326 Japanese and 178 English\n- Fixed: the result always said 0 right\n- A question no longer shows its own answer; the right answer is marked in the sentence\n- A short guide, progress by level, and a new icon written with a pen",
+          "notes_mn": "- Шинэ нүүр: өнөөдрийн өгүүлбэр, бүх дүрэм нэг шугам дээр түвшин түвшнээрээ\n- 85 шинэ дүрэм: япон 326, англи 178\n- Дүн үргэлж \"0 зөв\" гэж гардаг алдааг зассан\n- Асуулт хариугаа өөрөө хэлчихдэг байсныг зассан, зөв хариулт өгүүлбэр дотроо тодорно\n- Товч заавар, түвшин бүрийн ахиц, үзгээр бичсэн шинэ icon",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/grammarline-v0.4.2/Grammarline-0.4.2.apk",
+          "sha256": "00ecb7c16aa74472709635f529cfbb46239836a3e55ae914699d9a763f1d5be1",
+          "size": 1860980
+        },
+        {
           "version": "0.2.0",
           "code": 2,
           "channel": "stable",
