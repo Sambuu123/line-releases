@@ -130,6 +130,17 @@
       "order": 2,
       "releases": [
         {
+          "version": "0.5.0",
+          "code": 8,
+          "channel": "stable",
+          "date": "2026-12-23",
+          "notes": "- 37 more English grammar points, from A1 to C2: 215 in all, each with an explanation and exercises",
+          "notes_mn": "- A1-ээс C2 хүртэл 37 англи дүрэм нэмэгдсэн: нийт 215, бүгд тайлбар, дасгалтай",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/grammarline-v0.5.0/Grammarline-0.5.0.apk",
+          "sha256": "d15fd0177220c24ac742c9c16fcd46b678c7db82686108de00e383f86400d789",
+          "size": 1885556
+        },
+        {
           "version": "0.4.2",
           "code": 7,
           "channel": "stable",
