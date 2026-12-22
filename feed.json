@@ -54,6 +54,17 @@
       "order": 1,
       "releases": [
         {
+          "version": "1.8.1",
+          "code": 18,
+          "channel": "stable",
+          "date": "2026-12-22",
+          "notes": "The letters are one tap away: a new button at the top of the home screen (あ for Japanese, Aa for English) opens them at any time.",
+          "notes_mn": "Үсэг рүү нэг товчоор орно: нүүр хуудасны дээд талын шинэ товч (япон хэлэнд あ, англи хэлэнд Aa) үсгийн хүснэгтийг хэзээ ч нээнэ.",
+          "url": "https://github.com/Sambuu123/line-releases/releases/download/wordline-v1.8.1/Wordline-1.8.1.apk",
+          "sha256": "7694a8478e828d393783547b7e29e4e381431a5d2395df3c7790462628736dd3",
+          "size": 3585787
+        },
+        {
           "version": "1.8.0",
           "code": 17,
           "channel": "stable",
